@@ -59,6 +59,7 @@ Welcome to my GitHub! I am a Full-Stack, AI, and Systems Software Developer engi
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-%233499CD.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![Gradio](https://img.shields.io/badge/Gradio-%231F2937.svg?style=for-the-badge&logo=gradio&logoColor=%23FF7C00)
+
 **DevOps & Tools**
 <br>
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
