@@ -99,7 +99,44 @@ flowchart LR
 
 ---
 
+
 ### <img src="./icons/systems.png" width="24" height="24" align="absmiddle" alt="user" /> How I Automate & Manage Systems (Infrastructure & OS)
+
+### <img src="./icons/systems.png" width="24" height="24" align="absmiddle" alt="user" /> How I Automate & Manage Systems (Infrastructure & OS)
+
+```mermaid
+flowchart LR
+    %% Defining styles
+    classDef devops fill:#2088FF,stroke:#333,stroke-width:2px,color:#fff;
+    classDef os fill:#FCC624,stroke:#333,stroke-width:2px,color:#000;
+    classDef script fill:#4EAA25,stroke:#333,stroke-width:2px,color:#fff;
+    classDef core fill:#00599C,stroke:#333,stroke-width:2px,color:#fff;
+    classDef rust fill:#B7410E,stroke:#333,stroke-width:2px,color:#fff;
+
+    %% Nodes
+    Dev([💻 Git Version Control<br/>Code Push]):::devops
+    
+    subgraph CI/CD Pipeline
+        Actions[⚙️ GitHub Actions<br/>Linting, Clippy & Testing]:::devops
+    end
+
+    subgraph OS & Low-Level Architecture
+        Server[🐧 Linux Environment<br/>POSIX Standards]:::os
+        Cron[🕰️ Cron Daemon<br/>Automation]:::os
+        Bash[📜 Bash / Shell<br/>System Utilities]:::script
+        CProg[⚙️ C Programming<br/>Memory & Process Control]:::core
+        RustProg[🦀 Rust & Cargo<br/>Memory-Safe Systems & CLI]:::rust
+    end
+
+    %% Connections
+    Dev -->|Triggers| Actions
+    Actions -->|Automated Deployment| Server
+    Server -->|Schedules Tasks| Cron
+    Cron -->|Executes| Bash
+    Server -->|Direct System Calls| CProg
+    Server -->|Systems & CLI Tooling| RustProg
+```
+
 
 ```mermaid
 flowchart LR
