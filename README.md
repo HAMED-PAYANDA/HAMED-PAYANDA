@@ -53,13 +53,12 @@ Welcome to my GitHub! I am a Full-Stack, AI, and Systems Software Developer engi
 
 **AI, Data & Libraries**
 <br>
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-%231F2937.svg?style=for-the-badge&logo=TensorFlow&logoColor=%23FF6F00)
 ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
 ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Gradio](https://img.shields.io/badge/Gradio-FF7C00?style=for-the-badge&logo=gradio&logoColor=white)
-
+![scikit-learn](https://img.shields.io/badge/scikit--learn-%233499CD.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Gradio](https://img.shields.io/badge/Gradio-%231F2937.svg?style=for-the-badge&logo=gradio&logoColor=%23FF7C00)
 **DevOps & Tools**
 <br>
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
