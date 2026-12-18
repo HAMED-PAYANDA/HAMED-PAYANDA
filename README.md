@@ -12,9 +12,16 @@
 </div>
 <br>
 
-Welcome to my GitHub! I am a dedicated Full-Stack Software Developer engineering intelligent, data-driven systems, scalable web applications, and resilient Linux infrastructure. I specialize in building robust back-end architectures, integrating AI models, and automating secure enterprise workflows to create seamless user experiences.
+Welcome to my GitHub! I am a Full-Stack, AI, and Systems Software Developer engineering intelligent, data-driven applications, memory-safe systems tooling, and resilient Linux infrastructure. I specialize in building robust back-end architectures, integrating machine learning models, and automating secure enterprise workflows.
 
 ### <img src="./icons/about.png" width="24" height="24" align="absmiddle" alt="user" /> About Me
+
+- <img src="./icons/working.png" width="20" height="20" align="absmiddle" alt="scope" /> **I’m currently working on:** scalable Full-Stack applications, memory-safe systems and CLI tooling in Rust, and data-driven AI/ML pipelines.
+- <img src="./icons/learning.png" width="20" height="20" align="absmiddle" alt="seed" /> **I’m currently learning:** production deployment and security for AI/ML systems, advanced Rust concurrency and systems architecture, and high-performance back-end optimization.
+- <img src="./icons/collab.png" width="20" height="20" align="absmiddle" alt="handshake" /> **I’m looking to collaborate on:** open-source AI tools, memory-safe Rust/C systems projects, Full-Stack applications, and Linux automation workflows.
+- <img src="./icons/ask.png" width="20" height="20" align="absmiddle" alt="chat" /> **Ask me about:** Rust, Python, C#, Java, JavaScript, C, R, back-end architecture, AI/ML integration, and Linux shell automation.
+- <img src="./icons/contact.png" width="20" height="20" align="absmiddle" alt="mail" /> **How to reach me:** Let's connect on [LinkedIn](https://linkedin.com/in/YOUR-PROFILE-URL) or reach out via email at [hamedpayanda@gmail.com](mailto:hamedpayanda@gmail.com).
+- <img src="./icons/fact.png" width="20" height="20" align="absmiddle" alt="zap" /> **Fun fact:** My programming journey started by snapping together visual code blocks in Scratch; today I engineer AI models, full-stack architectures, memory-safe Rust systems, and custom Linux/UNIX environments!
 
 - <img src="./icons/working.png" width="20" height="20" align="absmiddle" alt="scope" /> **I’m currently working on:** developing scalable Full-Stack web applications and integrating custom AI models to build smarter, data-driven software solutions.
 - <img src="./icons/learning.png" width="20" height="20" align="absmiddle" alt="seed" /> **I’m currently learning:** advanced deployment strategies for machine learning models, low-level memory management in C, and optimizing back-end architecture for high-performance applications.
